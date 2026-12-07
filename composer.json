@@ -1,0 +1,49 @@
+{
+    "name": "adems/dapur-google",
+    "description": "Modul Google untuk Dapur AdeMS: sambungan akun Google lewat OAuth (token terenkripsi) dan Google Calendar API, untuk dipakai modul lain",
+    "type": "library",
+    "license": "BSD-3-Clause",
+    "keywords": [
+        "dapur",
+        "adems",
+        "laminas",
+        "mezzio",
+        "google",
+        "oauth",
+        "calendar"
+    ],
+    "homepage": "https://www.adems.id",
+    "authors": [
+        {
+            "name": "Ade M Saragih",
+            "homepage": "https://www.adems.id"
+        }
+    ],
+    "require": {
+        "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0",
+        "ext-curl": "*",
+        "ext-sodium": "*",
+        "adems/dapur-database": "^1.1",
+        "adems/dapur-user": "^2.10",
+        "laminas/laminas-db": "^2.22",
+        "laminas/laminas-diactoros": "^3.9",
+        "psr/container": "^1.1 || ^2.0",
+        "psr/http-server-handler": "^1.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "AdeMS\\Dapur\\Google\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "AdeMS\\Dapur\\Google\\Test\\": "test/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}
