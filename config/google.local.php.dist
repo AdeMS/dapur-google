@@ -1,0 +1,21 @@
+<?php
+
+/**
+ * Pengaturan adems/dapur-google. Salin ke config/autoload/google.local.php di folder inti (file *.local.php
+ * diabaikan Git), isi sendiri, lalu batasi izinnya seperti database.local.php (grup web server, 640).
+ * Jangan kirim isinya lewat chat atau email.
+ */
+
+return [
+    'google' => [
+        // Dari Google Cloud > Google Auth Platform > Clients > (client Web application).
+        'client_id'     => '',
+        'client_secret' => '',
+        // Kunci enkripsi token Google di database: 32 byte acak, base64. Buat sekali dengan
+        //     php -r "echo base64_encode(random_bytes(32)), PHP_EOL;"
+        // Bila diganti, semua user harus menghubungkan Google lagi.
+        'kunci'         => '',
+        // Batas waktu satu permintaan ke Google, detik.
+        // 'batas_waktu' => 15,
+    ],
+];
