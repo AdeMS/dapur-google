@@ -23,7 +23,7 @@ final class ConfigProvider
     public function __invoke(): array
     {
         return [
-            'dapur'        => ['skema' => [GoogleSkema::class]],
+            'dapur'        => ['skema' => [GoogleSkema::class], 'periksa' => [PemeriksaanGoogle::class]],
             'dashboard'    => [
                 'halaman' => [
                     ['rute' => 'google.hubungkan', 'jalur' => '/google/hubungkan', 'handler' => HubungkanHandler::class, 'metode' => ['POST']],
