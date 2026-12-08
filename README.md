@@ -55,6 +55,14 @@ diganti, semua user perlu menghubungkan Google lagi.
 Lalu jalankan `php dapur pasang` (atau `php dapur pasang --website=<domain>` bila modul dipasang di website) untuk
 membuat tabel `google_sambungan`.
 
+## Pemeriksaan server
+
+Dengan [adems/dapur-database](https://github.com/AdeMS/dapur-database) 1.3 dan Dapur AdeMS 2.15, perintah
+`php dapur periksa` ikut memeriksa Google di website yang memuat modul ini: `client_id`, `client_secret`, dan `kunci`
+(base64 dari 32 byte acak) sudah diisi dan sah, dan ada modul yang memakainya. Pengaturan kosong bukan kesalahan.
+Rahasia client dan kunci tidak pernah ditampilkan. Keadaan sambungan tiap akun diperiksa modul pemakainya (mis.
+Uang AdeMS).
+
 ## Memakai di modul lain
 
 Modul pemakai menyertakan `AdeMS\Dapur\Google\ConfigProvider` (mis. digabung di ConfigProvider-nya) dan mendaftarkan
