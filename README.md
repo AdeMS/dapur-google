@@ -96,6 +96,11 @@ $akses->putuskan($userId, 'uang.kalender');           // cabut izin di Google, h
 
 Kegagalan dilempar sebagai `GagalGoogle`; `$e->putus === true` berarti user harus menghubungkan Google lagi.
 
+## Gabungkan akun
+
+Bila dua akun digabungkan (adems/dapur-user ^2.15), sambungan Google akun yang ditutup pindah ke akun yang
+dipertahankan. Bila keduanya punya sambungan untuk keperluan yang sama, milik akun yang dipertahankan yang dipakai.
+
 ## Keamanan
 
 - Alur OAuth memakai `state` acak sekali pakai (berlaku 15 menit) dan PKCE (S256).
